@@ -1,0 +1,17 @@
+MCC_tree_normal.txt filter=lfs diff=lfs merge=lfs -text
+SMUTH2.m filter=lfs diff=lfs merge=lfs -text
+Taper.m filter=lfs diff=lfs merge=lfs -text
+ZC_TAPER.m filter=lfs diff=lfs merge=lfs -text
+autochoice_lp.m filter=lfs diff=lfs merge=lfs -text
+calculate_SNR.m filter=lfs diff=lfs merge=lfs -text
+normal_parameter.txt filter=lfs diff=lfs merge=lfs -text
+DC_mean.m filter=lfs diff=lfs merge=lfs -text
+FAS_Smooth.m filter=lfs diff=lfs merge=lfs -text
+J250120210521214834.dat filter=lfs diff=lfs merge=lfs -text
+fbutter.m filter=lfs diff=lfs merge=lfs -text
+main.mlx filter=lfs diff=lfs merge=lfs -text
+FAS_Smooth1.m filter=lfs diff=lfs merge=lfs -text
+Filter.m filter=lfs diff=lfs merge=lfs -text
+autochoice_fhp_RF.m filter=lfs diff=lfs merge=lfs -text
+segmoid.m filter=lfs diff=lfs merge=lfs -text
+final_RFtrees.mat filter=lfs diff=lfs merge=lfs -text
